@@ -1,0 +1,35 @@
+{
+ "experience_per_level": {
+  "type": "expression",
+  "data": {
+   "expression": "30 + level * 10 + level ^ 1.7"
+  }
+ },
+ "sources": [
+  {
+   "type": "prideskills:craft_item",
+   "data": {
+    "experience": "min(count, 8) * 0.6",
+    "description": "Craft anything: 0.6 xp per item (max 8 per craft)."
+   }
+  },
+  {
+   "type": "prideskills:smelt_item",
+   "data": {
+    "experience": "count * 0.5",
+    "description": "Take smelted items out of a furnace: 0.5 xp each."
+   }
+  },
+  {
+   "type": "prideskills:place_block",
+   "data": {
+    "experience": "0.1",
+    "description": "Place blocks: 0.1 xp each.",
+    "anti_farming": {
+     "limit_per_chunk": 200,
+     "reset_after_seconds": 120
+    }
+   }
+  }
+ ]
+}

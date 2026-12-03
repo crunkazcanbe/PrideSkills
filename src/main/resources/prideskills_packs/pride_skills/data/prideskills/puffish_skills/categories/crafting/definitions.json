@@ -1,0 +1,620 @@
+{
+ "root": {
+  "title": "Apprentice",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:crafting_table"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crafting_refund",
+     "value": 0.02,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Learn the trade.",
+  "size": 1.3
+ },
+ "artisan_0": {
+  "title": "Frugal I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stick"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crafting_refund",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Chance to get an ingredient back when crafting."
+ },
+ "artisan_1": {
+  "title": "Frugal II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:planks"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crafting_refund",
+     "value": 0.04,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "artisan_2": {
+  "title": "Master Artisan",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:chest"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crafting_refund",
+     "value": 0.06,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "artisan_3": {
+  "title": "Grand Artisan",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ender_chest"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crafting_refund",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:ender_chest 1"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 8
+ },
+ "smelter_0": {
+  "title": "Hot Hands I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:furnace"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:smelting_bonus",
+     "value": 0.05,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Chance of a bonus item when taking smelted items."
+ },
+ "smelter_1": {
+  "title": "Coal Saver",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:coal"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:coal 32"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "32 coal for the road."
+ },
+ "smelter_2": {
+  "title": "Hot Hands II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_ingot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:smelting_bonus",
+     "value": 0.08,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "smelter_3": {
+  "title": "Forgemaster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lava_bucket"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:smelting_bonus",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 8
+ },
+ "smith_0": {
+  "title": "Smithing I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_ingot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:repair_cost",
+     "value": -0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Anvil work costs fewer levels."
+ },
+ "smith_1": {
+  "title": "Smithing II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:anvil"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:repair_cost",
+     "value": -0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "smith_2": {
+  "title": "Armorer",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "armor",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "smith_3": {
+  "title": "Smithing III",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:repair_cost",
+     "value": -0.12,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "smith_4": {
+  "title": "Legendary Smith",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "armor",
+     "value": 3,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "armor_toughness",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 10
+ },
+ "builder_0": {
+  "title": "Long Arms I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ladder"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "reach",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Reach blocks a little further."
+ },
+ "builder_1": {
+  "title": "Scaffolder",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:planks"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:mining_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Tear down mistakes faster."
+ },
+ "builder_2": {
+  "title": "Long Arms II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fence"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "reach",
+     "value": 0.75,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "builder_3": {
+  "title": "Architect",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:brick_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "reach",
+     "value": 1.0,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:stonebrick 64"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 8
+ },
+ "tinker_0": {
+  "title": "Redstone Kit",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:redstone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:redstone 32"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "32 redstone dust."
+ },
+ "tinker_1": {
+  "title": "Piston Pack",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:piston"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:piston 8"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "8 pistons."
+ },
+ "tinker_2": {
+  "title": "Tinker's Luck",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:repeater"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "tinker_3": {
+  "title": "Inventor",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:observer"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:observer 8"
+    }
+   },
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:hopper 4"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crafting_refund",
+     "value": 0.05,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 8
+ }
+}

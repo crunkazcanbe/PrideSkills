@@ -1,0 +1,1260 @@
+{
+ "warrior_0": {
+  "title": "The Warrior",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "max_health",
+     "value": 4,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:melee_damage",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:ranged_damage",
+     "value": -0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "+2 hearts, +10% melee, -10% ranged. Choosing a class locks the others (respec to change).",
+  "size": 1.4
+ },
+ "warrior_1": {
+  "title": "Battle Hardened",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:resistance",
+     "value": 0.06,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "warrior_2": {
+  "title": "Cleave",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:melee_damage",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "warrior_3": {
+  "title": "Unbreakable",
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "resistance"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "max_health",
+     "value": 4,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "warrior_4": {
+  "title": "Warlord",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:melee_damage",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "knockback_resistance",
+     "value": 0.3,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 6
+ },
+ "ranger_0": {
+  "title": "The Ranger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:ranged_damage",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "movement_speed",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "max_health",
+     "value": -2,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "+15% ranged, +3% speed, -1 heart. Choosing a class locks the others (respec to change).",
+  "size": 1.4
+ },
+ "ranger_1": {
+  "title": "Fletcher",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:arrow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:arrow 64"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "ranger_2": {
+  "title": "Swift Shot",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:bow_projectile_speed",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "ranger_3": {
+  "title": "Hunter's Mark",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spectral_arrow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:ranged_damage",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "ranger_4": {
+  "title": "Sharpshooter",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ender_eye"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:ranged_damage",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crit_chance",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 6
+ },
+ "mage_0": {
+  "title": "The Mage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_rod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:magic_damage",
+     "value": 0.25,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:potion_duration",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:melee_damage",
+     "value": -0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "+25% magic, +20% potion time, -10% melee. Choosing a class locks the others (respec to change).",
+  "size": 1.4
+ },
+ "mage_1": {
+  "title": "Mana Font",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:experience",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "mage_2": {
+  "title": "Arcane Shield",
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "absorption"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:magic_resistance",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "mage_3": {
+  "title": "Owl Sight",
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "night_vision"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:night_vision",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "mage_4": {
+  "title": "Archmage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nether_star"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:magic_damage",
+     "value": 0.3,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:regeneration",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 6
+ },
+ "rogue_0": {
+  "title": "The Rogue",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crit_chance",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:stealth",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "max_health",
+     "value": -2,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "+10% crit chance, stealth, -1 heart. Choosing a class locks the others (respec to change).",
+  "size": 1.4
+ },
+ "rogue_1": {
+  "title": "Shadowstep",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:coal"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:dodge",
+     "value": 0.06,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "rogue_2": {
+  "title": "Backstab",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crit_damage",
+     "value": 0.4,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "rogue_3": {
+  "title": "Light Fingers",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:gold_nugget"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "rogue_4": {
+  "title": "Assassin",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wither_skeleton_skull"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crit_chance",
+     "value": 0.12,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:stealth",
+     "value": 0.2,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 6
+ },
+ "paladin_0": {
+  "title": "The Paladin",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:shield"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:resistance",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:healing",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "attack_speed",
+     "value": -0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "+10% resistance, +15% healing, -5% attack speed. Choosing a class locks the others (respec to change).",
+  "size": 1.4
+ },
+ "paladin_1": {
+  "title": "Holy Light",
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "regeneration"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:regeneration",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "paladin_2": {
+  "title": "Retribution",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cactus"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:thorns",
+     "value": 0.2,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "paladin_3": {
+  "title": "Bastion",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "armor",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "paladin_4": {
+  "title": "Crusader",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "max_health",
+     "value": 6,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:healing",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 6
+ },
+ "druid_0": {
+  "title": "The Druid",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sapling"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crop_yield",
+     "value": 0.2,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:tamed_damage",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:melee_damage",
+     "value": -0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "+20% crop chance, stronger pets, -5% melee. Choosing a class locks the others (respec to change).",
+  "size": 1.4
+ },
+ "druid_1": {
+  "title": "Wild Bond",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:tamed_resistance",
+     "value": 0.25,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "druid_2": {
+  "title": "Grove Tender",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:dye:15"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:dye 32 15"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "druid_3": {
+  "title": "Nature's Mend",
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "regeneration"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:healing",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "druid_4": {
+  "title": "Archdruid",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leaves"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:breeding_twins",
+     "value": 0.3,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crop_yield",
+     "value": 0.3,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 6
+ },
+ "dwarf_0": {
+  "title": "The Dwarf",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:mining_speed",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:fortune",
+     "value": 0.25,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "movement_speed",
+     "value": -0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "+15% mining speed, +0.25 fortune, -3% speed. Choosing a class locks the others (respec to change).",
+  "size": 1.4
+ },
+ "dwarf_1": {
+  "title": "Stonesense",
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "night_vision"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:night_vision",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "dwarf_2": {
+  "title": "Deep Pockets",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:chest"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:fortune",
+     "value": 0.25,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "dwarf_3": {
+  "title": "Iron Gut",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cooked_porkchop"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:stamina",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "dwarf_4": {
+  "title": "Mountain King",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:mining_speed",
+     "value": 0.25,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "max_health",
+     "value": 4,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 6
+ },
+ "bard_0": {
+  "title": "The Bard",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:jukebox"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:experience",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:resistance",
+     "value": -0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "+1 luck, +15% XP, -5% resistance. Choosing a class locks the others (respec to change).",
+  "size": 1.4
+ },
+ "bard_1": {
+  "title": "Inspiring Tune",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:record_cat"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "movement_speed",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "bard_2": {
+  "title": "Silver Tongue",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:emerald"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:emerald 8"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "bard_3": {
+  "title": "Encore",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:note_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:experience",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "bard_4": {
+  "title": "Maestro",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:record_13"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "luck",
+     "value": 2,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:sprinting_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 6
+ }
+}

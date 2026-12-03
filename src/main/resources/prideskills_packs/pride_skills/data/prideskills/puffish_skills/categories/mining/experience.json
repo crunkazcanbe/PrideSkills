@@ -1,0 +1,88 @@
+{
+ "experience_per_level": {
+  "type": "expression",
+  "data": {
+   "expression": "30 + level * 10 + level ^ 1.7"
+  }
+ },
+ "sources": [
+  {
+   "type": "prideskills:mine_block",
+   "data": {
+    "experience": [
+     {
+      "condition": "is_ore & !silk",
+      "expression": "8"
+     },
+     {
+      "condition": "is_ore & silk",
+      "expression": "2"
+     },
+     {
+      "condition": "is_stone",
+      "expression": "0.4"
+     },
+     {
+      "condition": "is_dirt",
+      "expression": "0.15"
+     }
+    ],
+    "description": "Ores give 8 xp (2 with Silk Touch), stone 0.4, dirt 0.15.",
+    "variables": {
+     "is_ore": {
+      "operations": [
+       {
+        "type": "get_mined_block_state"
+       },
+       {
+        "type": "prideskills:test",
+        "data": {
+         "block": "#c:ores"
+        }
+       }
+      ]
+     },
+     "is_stone": {
+      "operations": [
+       {
+        "type": "get_mined_block_state"
+       },
+       {
+        "type": "prideskills:test",
+        "data": {
+         "block": "#base_stone_overworld"
+        }
+       }
+      ]
+     },
+     "is_dirt": {
+      "operations": [
+       {
+        "type": "get_mined_block_state"
+       },
+       {
+        "type": "prideskills:test",
+        "data": {
+         "block": "#dirt"
+        }
+       }
+      ]
+     },
+     "silk": {
+      "operations": [
+       {
+        "type": "get_tool_item_stack"
+       },
+       {
+        "type": "prideskills:test",
+        "data": {
+         "nbt": "{Enchantments:[{id:\"minecraft:silk_touch\"}]}"
+        }
+       }
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

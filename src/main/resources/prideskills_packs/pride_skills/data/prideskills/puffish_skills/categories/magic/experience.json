@@ -1,0 +1,40 @@
+{
+ "experience_per_level": {
+  "type": "expression",
+  "data": {
+   "expression": "30 + level * 10 + level ^ 1.7"
+  }
+ },
+ "sources": [
+  {
+   "type": "prideskills:enchant_item",
+   "data": {
+    "experience": "levels * 1.5 + 5",
+    "description": "Enchant items: 5 xp + 1.5 per enchanting level.",
+    "variables": {
+     "levels": {
+      "operations": [
+       {
+        "type": "get_levels"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "type": "prideskills:drink_potion",
+   "data": {
+    "experience": "6",
+    "description": "Drink potions: 6 xp."
+   }
+  },
+  {
+   "type": "prideskills:gain_experience",
+   "data": {
+    "experience": "amount * 0.4",
+    "description": "Pick up XP orbs: 0.4 per point."
+   }
+  }
+ ]
+}

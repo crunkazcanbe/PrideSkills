@@ -1,0 +1,128 @@
+{
+ "root": {
+  "definition": "root",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "harvest0": {
+  "definition": "harvest_0",
+  "x": 0,
+  "y": -56
+ },
+ "harvest1": {
+  "definition": "harvest_1",
+  "x": 6,
+  "y": -100
+ },
+ "harvest2": {
+  "definition": "harvest_2",
+  "x": 17,
+  "y": -143
+ },
+ "harvest3": {
+  "definition": "harvest_3",
+  "x": 34,
+  "y": -185
+ },
+ "harvest4": {
+  "definition": "harvest_4",
+  "x": 55,
+  "y": -225
+ },
+ "ranch0": {
+  "definition": "ranch_0",
+  "x": 53,
+  "y": -17
+ },
+ "ranch1": {
+  "definition": "ranch_1",
+  "x": 97,
+  "y": -25
+ },
+ "ranch2": {
+  "definition": "ranch_2",
+  "x": 141,
+  "y": -28
+ },
+ "ranch3": {
+  "definition": "ranch_3",
+  "x": 186,
+  "y": -25
+ },
+ "angler0": {
+  "definition": "angler_0",
+  "x": 33,
+  "y": 45
+ },
+ "angler1": {
+  "definition": "angler_1",
+  "x": 54,
+  "y": 84
+ },
+ "angler2": {
+  "definition": "angler_2",
+  "x": 70,
+  "y": 126
+ },
+ "angler3": {
+  "definition": "angler_3",
+  "x": 81,
+  "y": 169
+ },
+ "angler4": {
+  "definition": "angler_4",
+  "x": 88,
+  "y": 215
+ },
+ "hearth0": {
+  "definition": "hearth_0",
+  "x": -33,
+  "y": 45
+ },
+ "hearth1": {
+  "definition": "hearth_1",
+  "x": -64,
+  "y": 77
+ },
+ "hearth2": {
+  "definition": "hearth_2",
+  "x": -98,
+  "y": 106
+ },
+ "hearth3": {
+  "definition": "hearth_3",
+  "x": -136,
+  "y": 130
+ },
+ "hearth4": {
+  "definition": "hearth_4",
+  "x": -177,
+  "y": 150
+ },
+ "wood0": {
+  "definition": "wood_0",
+  "x": -53,
+  "y": -17
+ },
+ "wood1": {
+  "definition": "wood_1",
+  "x": -93,
+  "y": -37
+ },
+ "wood2": {
+  "definition": "wood_2",
+  "x": -131,
+  "y": -61
+ },
+ "wood3": {
+  "definition": "wood_3",
+  "x": -166,
+  "y": -89
+ },
+ "wood4": {
+  "definition": "wood_4",
+  "x": -197,
+  "y": -122
+ }
+}

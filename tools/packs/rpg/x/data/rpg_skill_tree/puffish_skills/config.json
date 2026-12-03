@@ -1,0 +1,14 @@
+{
+	"version": 3,
+
+
+	"categories": [
+		"class",
+		"mining",
+		"chopping_wood",
+		"farming",
+		"digging",
+		"armorer",
+		"potionbag"
+	]
+}

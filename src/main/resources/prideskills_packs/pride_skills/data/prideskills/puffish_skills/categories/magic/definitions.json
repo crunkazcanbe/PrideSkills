@@ -1,0 +1,726 @@
+{
+ "root": {
+  "title": "Spark of Magic",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:glowstone_dust"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:magic_damage",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:experience",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Magic stirs.",
+  "size": 1.3
+ },
+ "arcane_0": {
+  "title": "Arcane Power I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_powder"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:magic_damage",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Potions of harming and magic hit harder."
+ },
+ "arcane_1": {
+  "title": "Arcane Power II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_rod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:magic_damage",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "arcane_2": {
+  "title": "Spellweaver",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ender_pearl"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:magic_damage",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "arcane_3": {
+  "title": "Archmage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nether_star"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:magic_damage",
+     "value": 0.25,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:regeneration",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 8
+ },
+ "ward_0": {
+  "title": "Warding I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:magma_cream"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:magic_resistance",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Take less magic damage."
+ },
+ "ward_1": {
+  "title": "Flame Ward",
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "fire_resistance"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:fire_resistance",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Take less fire damage."
+ },
+ "ward_2": {
+  "title": "Warding II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ghast_tear"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:magic_resistance",
+     "value": 0.12,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "ward_3": {
+  "title": "Aegis",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:totem_of_undying"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:magic_resistance",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:fire_resistance",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 8
+ },
+ "alchemy_0": {
+  "title": "Lasting Brews I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:potion"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:potion_duration",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Good potions last longer."
+ },
+ "alchemy_1": {
+  "title": "Lasting Brews II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:brewing_stand"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:potion_duration",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "alchemy_2": {
+  "title": "Alchemist",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cauldron"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:potion_duration",
+     "value": 0.25,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:potion 1 0 {Potion:\"minecraft:long_night_vision\"}"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "alchemy_3": {
+  "title": "Elixir Master",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:dragon_breath"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:potion_duration",
+     "value": 0.4,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:healing",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 8
+ },
+ "wisdom_0": {
+  "title": "Wisdom I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:experience",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "More vanilla XP from orbs."
+ },
+ "wisdom_1": {
+  "title": "Wisdom II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bookshelf"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:experience",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "wisdom_2": {
+  "title": "Scholar",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:experience",
+     "value": 0.12,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:experience_bottle 16"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "wisdom_3": {
+  "title": "Sage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:written_book"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:experience",
+     "value": 0.25,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 8
+ },
+ "enchant_0": {
+  "title": "Thrifty Enchanter I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:enchanting_table"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:enchant_discount",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Get 1 level back after each enchant."
+ },
+ "enchant_1": {
+  "title": "Lapis Pouch",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:dye:4"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:dye 32 4"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "32 lapis lazuli."
+ },
+ "enchant_2": {
+  "title": "Thrifty Enchanter II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:enchanted_book"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:enchant_discount",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "enchant_3": {
+  "title": "Runesmith",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:anvil"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:repair_cost",
+     "value": -0.25,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 3,
+  "description": "Anvil repairs cost 25% less.",
+  "size": 1.3,
+  "required_points": 8
+ },
+ "mystic_0": {
+  "title": "Owl Eyes",
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "night_vision"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:night_vision",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Permanent night vision."
+ },
+ "mystic_1": {
+  "title": "Aura of Life",
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "regeneration"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:regeneration",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Regenerate half a heart every 5 seconds."
+ },
+ "mystic_2": {
+  "title": "Featherfall",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:fall_resistance",
+     "value": 0.3,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "mystic_3": {
+  "title": "Ascendant",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:beacon"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:effect",
+    "data": {
+     "effect": "luck",
+     "amplifier": 0
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "max_health",
+     "value": 4,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "description": "Permanent Luck and two hearts.",
+  "size": 1.3,
+  "required_points": 8
+ }
+}

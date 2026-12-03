@@ -1,0 +1,722 @@
+{
+ "root": {
+  "title": "Green Thumb",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wheat_seeds"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crop_yield",
+     "value": 0.05,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "A farmer's first harvest.",
+  "size": 1.3
+ },
+ "harvest_0": {
+  "title": "Bountiful I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wheat"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crop_yield",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Chance of a double harvest from mature crops."
+ },
+ "harvest_1": {
+  "title": "Swift Scythe",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_hoe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:hoe_speed",
+     "value": 0.25,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Hoes work faster."
+ },
+ "harvest_2": {
+  "title": "Bountiful II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:carrot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crop_yield",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "harvest_3": {
+  "title": "Bountiful III",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:potato"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crop_yield",
+     "value": 0.2,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "harvest_4": {
+  "title": "Golden Harvest",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_carrot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:crop_yield",
+     "value": 0.35,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:golden_carrot 8"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 10
+ },
+ "ranch_0": {
+  "title": "Animal Friend",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wheat"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:breeding_twins",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Bred animals sometimes have twins."
+ },
+ "ranch_1": {
+  "title": "Herder",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lead"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "movement_speed",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Keep up with the herd."
+ },
+ "ranch_2": {
+  "title": "Fertile Fields",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:egg"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:breeding_twins",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "ranch_3": {
+  "title": "Rancher",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:saddle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:breeding_twins",
+     "value": 0.25,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:tamed_resistance",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 8
+ },
+ "angler_0": {
+  "title": "Patient Line I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fishing_rod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:fishing_luck",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Chance of an extra catch."
+ },
+ "angler_1": {
+  "title": "Sea Luck",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fish:1"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Better treasure from the sea."
+ },
+ "angler_2": {
+  "title": "Patient Line II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fish:2"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:fishing_luck",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "angler_3": {
+  "title": "Gills",
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "water_breathing"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:water_breathing",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "swim_speed",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Breathe and swim like a fish."
+ },
+ "angler_4": {
+  "title": "Master Angler",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fish:3"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:fishing_luck",
+     "value": 0.3,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 10
+ },
+ "hearth_0": {
+  "title": "Hearty Meals I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bread"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:stamina",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Get hungry more slowly."
+ },
+ "hearth_1": {
+  "title": "Herbal Remedy",
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "regeneration"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:healing",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "All healing is stronger."
+ },
+ "hearth_2": {
+  "title": "Hearty Meals II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cooked_beef"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:stamina",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "hearth_3": {
+  "title": "Full Pantry",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cake"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:hunger_regen",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Restore 1 food point every 30 seconds."
+ },
+ "hearth_4": {
+  "title": "Feast",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "max_health",
+     "value": 4,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:healing",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 10
+ },
+ "wood_0": {
+  "title": "Lumberjack I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wooden_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:axe_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Axes chop faster."
+ },
+ "wood_1": {
+  "title": "Timber I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:log"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:log_yield",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Chance of an extra log."
+ },
+ "wood_2": {
+  "title": "Lumberjack II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:axe_speed",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "wood_3": {
+  "title": "Timber II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:log2"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:log_yield",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "wood_4": {
+  "title": "Forest Lord",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sapling"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:axe_speed",
+     "value": 0.3,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:log_yield",
+     "value": 0.25,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 10
+ }
+}

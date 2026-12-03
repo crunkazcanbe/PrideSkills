@@ -1,0 +1,662 @@
+{
+ "root": {
+  "title": "Miner's Instinct",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stone_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:mining_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "The first swing of a long career.",
+  "size": 1.3
+ },
+ "speed_0": {
+  "title": "Quick Pick I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wooden_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:pickaxe_speed",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Pickaxes dig faster."
+ },
+ "speed_1": {
+  "title": "Quick Pick II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:pickaxe_speed",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "speed_2": {
+  "title": "Momentum",
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "haste"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:mining_speed",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 2,
+  "description": "Every tool digs faster."
+ },
+ "speed_3": {
+  "title": "Quick Pick III",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:pickaxe_speed",
+     "value": 0.12,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "speed_4": {
+  "title": "Tunnel Bore",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:mining_speed",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 3,
+  "description": "Stone melts before you.",
+  "size": 1.3,
+  "required_points": 10
+ },
+ "fortune_0": {
+  "title": "Lucky Strike I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:coal"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:fortune",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Chance for an extra Fortune level on ores."
+ },
+ "fortune_1": {
+  "title": "Lucky Strike II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:redstone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:fortune",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "fortune_2": {
+  "title": "Gem Sense",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:emerald"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:fortune",
+     "value": 0.25,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "fortune_3": {
+  "title": "Lucky Strike III",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:dye:4"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:fortune",
+     "value": 0.2,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "fortune_4": {
+  "title": "Motherlode",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:fortune",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:command",
+    "data": {
+     "command": "give @s minecraft:diamond 2"
+    }
+   }
+  ],
+  "cost": 3,
+  "description": "Fortune +0.5 and two diamonds to celebrate.",
+  "size": 1.3,
+  "required_points": 10
+ },
+ "dig_0": {
+  "title": "Shovel Knight I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wooden_shovel"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:shovel_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Shovels dig faster."
+ },
+ "dig_1": {
+  "title": "Shovel Knight II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_shovel"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:shovel_speed",
+     "value": 0.12,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1
+ },
+ "dig_2": {
+  "title": "Earthmover",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:gravel"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:shovel_speed",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "dig_3": {
+  "title": "Landscaper",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_shovel"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:shovel_speed",
+     "value": 0.25,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "reach",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "description": "Dig faster and reach further.",
+  "size": 1.3,
+  "required_points": 8
+ },
+ "deep_0": {
+  "title": "Dark Sight",
+  "icon": {
+   "type": "effect",
+   "data": {
+    "effect": "night_vision"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:night_vision",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "See in the dark forever (night vision)."
+ },
+ "deep_1": {
+  "title": "Cave Lungs",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:glass_bottle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:water_breathing",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2,
+  "description": "Breathe underwater in flooded caves."
+ },
+ "deep_2": {
+  "title": "Stone Skin",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cobblestone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:resistance",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:explosion_resistance",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Creepers and cave-ins hurt less."
+ },
+ "deep_3": {
+  "title": "Delver",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:torch"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "max_health",
+     "value": 4,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "prideskills:effect",
+    "data": {
+     "effect": "haste",
+     "amplifier": 0
+    }
+   }
+  ],
+  "cost": 3,
+  "description": "Permanent Haste and two extra hearts.",
+  "size": 1.3,
+  "required_points": 10
+ },
+ "wealth_0": {
+  "title": "Prospector I",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:gold_nugget"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "luck",
+     "value": 0.25,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "Better loot from chests and fishing."
+ },
+ "wealth_1": {
+  "title": "Ore Wisdom",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:experience",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "cost": 1,
+  "description": "More vanilla XP from everything."
+ },
+ "wealth_2": {
+  "title": "Prospector II",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:gold_ingot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 2
+ },
+ "wealth_3": {
+  "title": "Midas",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:gold_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "prideskills:experience",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "prideskills:attribute",
+    "data": {
+     "attribute": "luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "cost": 3,
+  "size": 1.3,
+  "required_points": 8
+ }
+}

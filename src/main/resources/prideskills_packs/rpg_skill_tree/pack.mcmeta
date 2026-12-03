@@ -1,0 +1,12 @@
+{
+	"pack": {
+		"description": "Rpg Skill tree",
+		"pack_format": 80,
+		"supported_formats": {
+			"min_inclusive": 0,
+			"max_inclusive": 94
+		},
+		"min_format": 0,
+		"max_format": 999
+	}
+}

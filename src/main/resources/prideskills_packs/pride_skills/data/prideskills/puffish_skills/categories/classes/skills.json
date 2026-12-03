@@ -1,0 +1,210 @@
+{
+ "warrior0": {
+  "definition": "warrior_0",
+  "x": 0,
+  "y": -70,
+  "root": true
+ },
+ "warrior1": {
+  "definition": "warrior_1",
+  "x": 7,
+  "y": -116
+ },
+ "warrior2": {
+  "definition": "warrior_2",
+  "x": 19,
+  "y": -161
+ },
+ "warrior3": {
+  "definition": "warrior_3",
+  "x": 37,
+  "y": -205
+ },
+ "warrior4": {
+  "definition": "warrior_4",
+  "x": 60,
+  "y": -247
+ },
+ "ranger0": {
+  "definition": "ranger_0",
+  "x": 49,
+  "y": -49,
+  "root": true
+ },
+ "ranger1": {
+  "definition": "ranger_1",
+  "x": 87,
+  "y": -77
+ },
+ "ranger2": {
+  "definition": "ranger_2",
+  "x": 127,
+  "y": -100
+ },
+ "ranger3": {
+  "definition": "ranger_3",
+  "x": 171,
+  "y": -118
+ },
+ "ranger4": {
+  "definition": "ranger_4",
+  "x": 217,
+  "y": -132
+ },
+ "mage0": {
+  "definition": "mage_0",
+  "x": 70,
+  "y": 0,
+  "root": true
+ },
+ "mage1": {
+  "definition": "mage_1",
+  "x": 116,
+  "y": 7
+ },
+ "mage2": {
+  "definition": "mage_2",
+  "x": 161,
+  "y": 19
+ },
+ "mage3": {
+  "definition": "mage_3",
+  "x": 205,
+  "y": 37
+ },
+ "mage4": {
+  "definition": "mage_4",
+  "x": 247,
+  "y": 60
+ },
+ "rogue0": {
+  "definition": "rogue_0",
+  "x": 49,
+  "y": 49,
+  "root": true
+ },
+ "rogue1": {
+  "definition": "rogue_1",
+  "x": 77,
+  "y": 87
+ },
+ "rogue2": {
+  "definition": "rogue_2",
+  "x": 100,
+  "y": 127
+ },
+ "rogue3": {
+  "definition": "rogue_3",
+  "x": 118,
+  "y": 171
+ },
+ "rogue4": {
+  "definition": "rogue_4",
+  "x": 132,
+  "y": 217
+ },
+ "paladin0": {
+  "definition": "paladin_0",
+  "x": 0,
+  "y": 70,
+  "root": true
+ },
+ "paladin1": {
+  "definition": "paladin_1",
+  "x": -7,
+  "y": 116
+ },
+ "paladin2": {
+  "definition": "paladin_2",
+  "x": -19,
+  "y": 161
+ },
+ "paladin3": {
+  "definition": "paladin_3",
+  "x": -37,
+  "y": 205
+ },
+ "paladin4": {
+  "definition": "paladin_4",
+  "x": -60,
+  "y": 247
+ },
+ "druid0": {
+  "definition": "druid_0",
+  "x": -49,
+  "y": 49,
+  "root": true
+ },
+ "druid1": {
+  "definition": "druid_1",
+  "x": -87,
+  "y": 77
+ },
+ "druid2": {
+  "definition": "druid_2",
+  "x": -127,
+  "y": 100
+ },
+ "druid3": {
+  "definition": "druid_3",
+  "x": -171,
+  "y": 118
+ },
+ "druid4": {
+  "definition": "druid_4",
+  "x": -217,
+  "y": 132
+ },
+ "dwarf0": {
+  "definition": "dwarf_0",
+  "x": -70,
+  "y": 0,
+  "root": true
+ },
+ "dwarf1": {
+  "definition": "dwarf_1",
+  "x": -116,
+  "y": -7
+ },
+ "dwarf2": {
+  "definition": "dwarf_2",
+  "x": -161,
+  "y": -19
+ },
+ "dwarf3": {
+  "definition": "dwarf_3",
+  "x": -205,
+  "y": -37
+ },
+ "dwarf4": {
+  "definition": "dwarf_4",
+  "x": -247,
+  "y": -60
+ },
+ "bard0": {
+  "definition": "bard_0",
+  "x": -49,
+  "y": -49,
+  "root": true
+ },
+ "bard1": {
+  "definition": "bard_1",
+  "x": -77,
+  "y": -87
+ },
+ "bard2": {
+  "definition": "bard_2",
+  "x": -100,
+  "y": -127
+ },
+ "bard3": {
+  "definition": "bard_3",
+  "x": -118,
+  "y": -171
+ },
+ "bard4": {
+  "definition": "bard_4",
+  "x": -132,
+  "y": -217
+ }
+}

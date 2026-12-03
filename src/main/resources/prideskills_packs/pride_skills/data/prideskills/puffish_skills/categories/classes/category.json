@@ -1,0 +1,15 @@
+{
+ "title": "Classes",
+ "description": "Pick ONE class. Each class is a path with strengths and a weakness.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:nether_star"
+  }
+ },
+ "background": "textures/gui/advancements/backgrounds/nether.png",
+ "unlocked_by_default": true,
+ "exclusive_root": true,
+ "color": "F5A9B8",
+ "level_limit": 69
+}

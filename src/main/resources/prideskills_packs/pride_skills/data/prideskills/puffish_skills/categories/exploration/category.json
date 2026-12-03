@@ -1,0 +1,15 @@
+{
+ "title": "Exploration",
+ "description": "Walk far, see everything, sleep under strange skies.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:compass"
+  }
+ },
+ "background": "textures/gui/advancements/backgrounds/adventure.png",
+ "unlocked_by_default": true,
+ "exclusive_root": false,
+ "color": "5BCEFA",
+ "level_limit": 41
+}

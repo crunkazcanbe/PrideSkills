@@ -1,0 +1,9 @@
+[{
+  "modid": "prideskills",
+  "name": "Pride Skills",
+  "description": "Skill trees for 1.12.2: zoomable glowing node graph, many trees, data-driven experience sources and rewards. Reads Pufferfish's Skills data packs. Made with AI (Claude Opus 5.5), directed by Josie.",
+  "version": "${version}",
+  "mcversion": "1.12.2",
+  "authorList": ["crunkazcanbe", "Claude Opus 5.5"],
+  "credits": "Format compatible with Pufferfish's Skills (pufmat). Bundled trees: Default Skill Trees (Pufferfish, CC0), RPG skill tree + Stronger Skill Tree (PanCaKe_0_0_0, MIT), Adventurer Skills (SundGGs, MIT)."
+}]

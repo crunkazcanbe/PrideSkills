@@ -1,0 +1,15 @@
+{
+ "title": "Crafting",
+ "description": "Smiths, smelters and builders.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:crafting_table"
+  }
+ },
+ "background": "textures/gui/advancements/backgrounds/husbandry.png",
+ "unlocked_by_default": true,
+ "exclusive_root": false,
+ "color": "FF8C00",
+ "level_limit": 42
+}

@@ -1,0 +1,614 @@
+  {
+  "instanthealth1": {
+    "title": "get instant health 1",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "instant_health"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s potion [potion_contents={potion:\"healing\"}] 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s splash_potion{Potion:\"minecraft:healing\"} 1"
+        }
+      }
+    ],
+    "description": "Instantly get a splash potion of instant health 1",
+    "size": 1,
+    "cost": 1
+  },
+  "instanthealth2": {
+    "title": "get instant health 2",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "instant_health"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+
+          "command": "give @p potion{Potion:\"minecraft:strong_healing\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+
+
+          "command": "give @p potion[potion_contents={potion:\"strong_healing\"}] 1"
+        }
+      }
+    ],
+    "description": "instantly get an instant health 2 potion",
+    "size": 1,
+    "cost": 2
+  
+  },
+  "fireres": {
+    "title": "get fire resistance",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "fire_resistance"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:fire_resistance\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion[potion_contents={potion:\"fire_resistance\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a fire resistance potion",
+    "size": 1,
+    "cost": 1
+  },
+  "firereslong": {
+    "title": "get fire resistance long",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "fire_resistance"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:long_fire_resistance\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "/give @p potion[potion_contents={potion:\"long_fire_resistance\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a fire resistance 8:00 long potion",
+    "size": 1,
+    "cost": 2
+  },
+  "invis": {
+    "title": "get invisibility",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "invisibility"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:invisibility\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion[potion_contents={potion:\"invisibility\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get an invisibility potion",
+    "size": 1,
+    "cost": 1
+  },
+  "invislong": {
+    "title": "get invisibility long",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "invisibility"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:long_invisibility\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "/give @p potion[potion_contents={potion:\"long_invisibility\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get an invisibility 8:00 long potion",
+    "size": 1,
+    "cost": 2
+  },
+  "strength": {
+    "title": "get strength",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "strength"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:strength\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion[potion_contents={potion:\"strength\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a strength potion",
+    "size": 1,
+    "cost": 1
+  },
+  "strengthlong": {
+    "title": "get strength long",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "strength"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:long_strength\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "/give @p potion[potion_contents={potion:\"long_strength\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a strength 8:00 long potion",
+    "size": 1,
+    "cost": 2
+  },
+  "strength2": {
+    "title": "get strength 2",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "strength"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "/give @p potion{Potion:\"minecraft:strong_strength\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion[potion_contents={potion:\"strong_strength\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a strength 2 potion",
+    "size": 1,
+    "cost": 2
+  },
+  "nightvision": {
+    "title": "get nightvision",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "night_vision"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:night_vision\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion[potion_contents={potion:\"night_vision\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a nightvision potion",
+    "size": 1,
+    "cost": 1
+  },
+  "nightvisionlong": {
+    "title": "get nightvision long",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "night_vision"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:long_night_vision\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion[potion_contents={potion:\"long_night_vision\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a nightvision 8:00 potion",
+    "size": 1,
+    "cost": 2
+  },
+  "speed": {
+    "title": "get swiftness",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "speed"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:swiftness\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion[potion_contents={potion:\"swiftness\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a swiftness potion",
+    "size": 1,
+    "cost": 1
+  },
+  "speedloing": {
+    "title": "get swiftness long",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "speed"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:long_swiftness\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion[potion_contents={potion:\"long_swiftness\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a swiftness 8:00 potion",
+    "size": 1,
+    "cost": 2
+  },
+  "speed2": {
+    "title": "get swiftness 2",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "speed"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:strong_swiftness\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion[potion_contents={potion:\"strong_swiftness\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a swiftness 2 potion",
+    "size": 1,
+    "cost": 2
+  },
+  "leaping": {
+    "title": "get leaping",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "jump_boost"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:leaping\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion[potion_contents={potion:\"leaping\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a jump boost potion",
+    "size": 1,
+    "cost": 1
+  },
+  "leapinglong": {
+    "title": "get leaping long",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "jump_boost"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:long_leaping\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion[potion_contents={potion:\"long_leaping\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a leaping 8:00 potion",
+    "size": 1,
+    "cost": 2
+  },
+  "leaping2": {
+    "title": "get leaping 2",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "jump_boost"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:strong_leaping\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion[potion_contents={potion:\"strong_leaping\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a leaping 2 potion",
+    "size": 1,
+    "cost": 2
+  },
+  "waterbreathing": {
+    "title": "get waterbreathing",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "water_breathing"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:water_breathing\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion[potion_contents={potion:\"water_breathing\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a water breathing potion",
+    "size": 1,
+    "cost": 1
+  },
+  "waterbreathinglong": {
+    "title": "get waterbreathing long",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "water_breathing"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion{Potion:\"minecraft:long_water_breathing\"} 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @p potion[potion_contents={potion:\"long_water_breathing\"}] 1"
+        }
+      }
+    ],
+    "description": "Instantly get a water breathing 8:00 potion",
+    "size": 1,
+    "cost": 2
+  }
+}

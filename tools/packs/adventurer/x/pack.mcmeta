@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "min_format": [94, 1],
+    "max_format": [94, 1],
+    "description": "Adds a balanced, fully custom skill tree designed to enhance progression within Pufferfish’s Skills."
+  }
+}

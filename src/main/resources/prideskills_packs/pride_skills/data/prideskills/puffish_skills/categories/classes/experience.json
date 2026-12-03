@@ -1,0 +1,47 @@
+{
+ "experience_per_level": {
+  "type": "expression",
+  "data": {
+   "expression": "40 + level * 15"
+  }
+ },
+ "sources": [
+  {
+   "type": "prideskills:gain_experience",
+   "data": {
+    "experience": "amount * 0.5",
+    "description": "Pick up XP orbs: 0.5 per point."
+   }
+  },
+  {
+   "type": "prideskills:level_up",
+   "data": {
+    "experience": "levels * 10",
+    "description": "Gain a vanilla XP level: 10 xp."
+   }
+  },
+  {
+   "type": "prideskills:kill_entity",
+   "data": {
+    "experience": "max_health / 10",
+    "description": "Defeat mobs: 1/10 of their max health.",
+    "variables": {
+     "max_health": {
+      "operations": [
+       {
+        "type": "get_killed_living_entity"
+       },
+       {
+        "type": "get_max_health"
+       }
+      ]
+     }
+    },
+    "anti_farming": {
+     "limit_per_chunk": 20,
+     "reset_after_seconds": 300
+    }
+   }
+  }
+ ]
+}

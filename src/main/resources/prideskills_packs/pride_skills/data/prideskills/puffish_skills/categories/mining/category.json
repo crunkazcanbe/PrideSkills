@@ -1,0 +1,15 @@
+{
+ "title": "Mining",
+ "description": "Dig deep. Ores are worth far more than stone.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:diamond_pickaxe"
+  }
+ },
+ "background": "textures/gui/advancements/backgrounds/stone.png",
+ "unlocked_by_default": true,
+ "exclusive_root": false,
+ "color": "8E8E8E",
+ "level_limit": 43
+}

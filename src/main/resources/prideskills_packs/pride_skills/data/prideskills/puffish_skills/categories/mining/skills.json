@@ -1,0 +1,118 @@
+{
+ "root": {
+  "definition": "root",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "speed0": {
+  "definition": "speed_0",
+  "x": 0,
+  "y": -56
+ },
+ "speed1": {
+  "definition": "speed_1",
+  "x": 6,
+  "y": -100
+ },
+ "speed2": {
+  "definition": "speed_2",
+  "x": 17,
+  "y": -143
+ },
+ "speed3": {
+  "definition": "speed_3",
+  "x": 34,
+  "y": -185
+ },
+ "speed4": {
+  "definition": "speed_4",
+  "x": 55,
+  "y": -225
+ },
+ "fortune0": {
+  "definition": "fortune_0",
+  "x": 53,
+  "y": -17
+ },
+ "fortune1": {
+  "definition": "fortune_1",
+  "x": 97,
+  "y": -25
+ },
+ "fortune2": {
+  "definition": "fortune_2",
+  "x": 141,
+  "y": -28
+ },
+ "fortune3": {
+  "definition": "fortune_3",
+  "x": 186,
+  "y": -25
+ },
+ "fortune4": {
+  "definition": "fortune_4",
+  "x": 231,
+  "y": -17
+ },
+ "dig0": {
+  "definition": "dig_0",
+  "x": 33,
+  "y": 45
+ },
+ "dig1": {
+  "definition": "dig_1",
+  "x": 54,
+  "y": 84
+ },
+ "dig2": {
+  "definition": "dig_2",
+  "x": 70,
+  "y": 126
+ },
+ "dig3": {
+  "definition": "dig_3",
+  "x": 81,
+  "y": 169
+ },
+ "deep0": {
+  "definition": "deep_0",
+  "x": -33,
+  "y": 45
+ },
+ "deep1": {
+  "definition": "deep_1",
+  "x": -64,
+  "y": 77
+ },
+ "deep2": {
+  "definition": "deep_2",
+  "x": -98,
+  "y": 106
+ },
+ "deep3": {
+  "definition": "deep_3",
+  "x": -136,
+  "y": 130
+ },
+ "wealth0": {
+  "definition": "wealth_0",
+  "x": -53,
+  "y": -17
+ },
+ "wealth1": {
+  "definition": "wealth_1",
+  "x": -93,
+  "y": -37
+ },
+ "wealth2": {
+  "definition": "wealth_2",
+  "x": -131,
+  "y": -61
+ },
+ "wealth3": {
+  "definition": "wealth_3",
+  "x": -166,
+  "y": -89
+ }
+}

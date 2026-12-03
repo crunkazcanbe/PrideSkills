@@ -1,0 +1,173 @@
+{
+ "root": {
+  "definition": "root",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "blade0": {
+  "definition": "blade_0",
+  "x": 0,
+  "y": -56
+ },
+ "blade1": {
+  "definition": "blade_1",
+  "x": 6,
+  "y": -100
+ },
+ "blade2": {
+  "definition": "blade_2",
+  "x": 17,
+  "y": -143
+ },
+ "blade3": {
+  "definition": "blade_3",
+  "x": 34,
+  "y": -185
+ },
+ "blade4": {
+  "definition": "blade_4",
+  "x": 55,
+  "y": -225
+ },
+ "blade5": {
+  "definition": "blade_5",
+  "x": 82,
+  "y": -264
+ },
+ "archery0": {
+  "definition": "archery_0",
+  "x": 48,
+  "y": -28
+ },
+ "archery1": {
+  "definition": "archery_1",
+  "x": 89,
+  "y": -45
+ },
+ "archery2": {
+  "definition": "archery_2",
+  "x": 132,
+  "y": -57
+ },
+ "archery3": {
+  "definition": "archery_3",
+  "x": 177,
+  "y": -63
+ },
+ "archery4": {
+  "definition": "archery_4",
+  "x": 223,
+  "y": -65
+ },
+ "archery5": {
+  "definition": "archery_5",
+  "x": 269,
+  "y": -61
+ },
+ "guard0": {
+  "definition": "guard_0",
+  "x": 48,
+  "y": 28
+ },
+ "guard1": {
+  "definition": "guard_1",
+  "x": 83,
+  "y": 55
+ },
+ "guard2": {
+  "definition": "guard_2",
+  "x": 115,
+  "y": 86
+ },
+ "guard3": {
+  "definition": "guard_3",
+  "x": 143,
+  "y": 122
+ },
+ "guard4": {
+  "definition": "guard_4",
+  "x": 168,
+  "y": 160
+ },
+ "guard5": {
+  "definition": "guard_5",
+  "x": 188,
+  "y": 202
+ },
+ "fury0": {
+  "definition": "fury_0",
+  "x": 0,
+  "y": 56
+ },
+ "fury1": {
+  "definition": "fury_1",
+  "x": -6,
+  "y": 100
+ },
+ "fury2": {
+  "definition": "fury_2",
+  "x": -17,
+  "y": 143
+ },
+ "fury3": {
+  "definition": "fury_3",
+  "x": -34,
+  "y": 185
+ },
+ "fury4": {
+  "definition": "fury_4",
+  "x": -55,
+  "y": 225
+ },
+ "fury5": {
+  "definition": "fury_5",
+  "x": -82,
+  "y": 264
+ },
+ "agility0": {
+  "definition": "agility_0",
+  "x": -48,
+  "y": 28
+ },
+ "agility1": {
+  "definition": "agility_1",
+  "x": -89,
+  "y": 45
+ },
+ "agility2": {
+  "definition": "agility_2",
+  "x": -132,
+  "y": 57
+ },
+ "agility3": {
+  "definition": "agility_3",
+  "x": -177,
+  "y": 63
+ },
+ "agility4": {
+  "definition": "agility_4",
+  "x": -223,
+  "y": 65
+ },
+ "beasts0": {
+  "definition": "beasts_0",
+  "x": -48,
+  "y": -28
+ },
+ "beasts1": {
+  "definition": "beasts_1",
+  "x": -83,
+  "y": -55
+ },
+ "beasts2": {
+  "definition": "beasts_2",
+  "x": -115,
+  "y": -86
+ },
+ "beasts3": {
+  "definition": "beasts_3",
+  "x": -143,
+  "y": -122
+ }
+}

@@ -1,0 +1,10 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="rpg_skill_tree"
+version="1.0"
+displayName="RPG skill tree"
+description="made by PanCaKe_0_0_0"
+authors="PanCaKe_0_0_0"

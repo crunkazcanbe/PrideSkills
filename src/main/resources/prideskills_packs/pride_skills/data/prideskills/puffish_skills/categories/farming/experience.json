@@ -1,0 +1,96 @@
+{
+ "experience_per_level": {
+  "type": "expression",
+  "data": {
+   "expression": "30 + level * 10 + level ^ 1.7"
+  }
+ },
+ "sources": [
+  {
+   "type": "prideskills:mine_block",
+   "data": {
+    "experience": [
+     {
+      "condition": "crop & ripe",
+      "expression": "3"
+     },
+     {
+      "condition": "log",
+      "expression": "1"
+     }
+    ],
+    "description": "Harvest ripe crops (3 xp) and chop logs (1 xp).",
+    "variables": {
+     "crop": {
+      "operations": [
+       {
+        "type": "get_mined_block_state"
+       },
+       {
+        "type": "prideskills:test",
+        "data": {
+         "block": "#minecraft:crops"
+        }
+       }
+      ]
+     },
+     "ripe": {
+      "operations": [
+       {
+        "type": "get_mined_block_state"
+       },
+       {
+        "type": "prideskills:is_mature"
+       }
+      ]
+     },
+     "log": {
+      "operations": [
+       {
+        "type": "get_mined_block_state"
+       },
+       {
+        "type": "prideskills:test",
+        "data": {
+         "block": "#logs"
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "type": "prideskills:breed_animal",
+   "data": {
+    "experience": "8",
+    "description": "Breed animals: 8 xp.",
+    "anti_farming": {
+     "limit_per_chunk": 12,
+     "reset_after_seconds": 300
+    }
+   }
+  },
+  {
+   "type": "prideskills:fish_item",
+   "data": {
+    "experience": "6",
+    "description": "Catch anything while fishing: 6 xp."
+   }
+  },
+  {
+   "type": "prideskills:tame_animal",
+   "data": {
+    "experience": "15",
+    "description": "Tame an animal: 15 xp."
+   }
+  },
+  {
+   "type": "prideskills:eat_food",
+   "data": {
+    "experience": "food * 0.5",
+    "description": "Eat food: half its hunger value."
+   }
+  }
+ ]
+}

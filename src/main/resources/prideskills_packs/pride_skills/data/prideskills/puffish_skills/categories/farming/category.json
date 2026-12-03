@@ -1,0 +1,15 @@
+{
+ "title": "Farming",
+ "description": "Crops, critters, fish and forests.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:wheat"
+  }
+ },
+ "background": "textures/gui/advancements/backgrounds/husbandry.png",
+ "unlocked_by_default": true,
+ "exclusive_root": false,
+ "color": "008026",
+ "level_limit": 45
+}

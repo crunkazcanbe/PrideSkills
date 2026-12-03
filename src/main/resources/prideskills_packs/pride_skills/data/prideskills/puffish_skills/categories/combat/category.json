@@ -1,0 +1,15 @@
+{
+ "title": "Combat",
+ "description": "Blades, bows and grit. Every fight makes you stronger.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:diamond_sword"
+  }
+ },
+ "background": "textures/gui/advancements/backgrounds/adventure.png",
+ "unlocked_by_default": true,
+ "exclusive_root": false,
+ "color": "E40303",
+ "level_limit": 59
+}

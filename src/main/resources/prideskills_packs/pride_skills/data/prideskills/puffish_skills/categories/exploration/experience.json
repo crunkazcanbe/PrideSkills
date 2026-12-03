@@ -1,0 +1,62 @@
+{
+ "experience_per_level": {
+  "type": "expression",
+  "data": {
+   "expression": "30 + level * 10 + level ^ 1.7"
+  }
+ },
+ "sources": [
+  {
+   "type": "prideskills:travel",
+   "data": {
+    "experience": "distance * 0.12",
+    "description": "Walk, sprint, swim or fly: about 3 xp per 25 blocks."
+   }
+  },
+  {
+   "type": "prideskills:discover_biome",
+   "data": {
+    "experience": "30",
+    "description": "Find a biome you have never been to: 30 xp."
+   }
+  },
+  {
+   "type": "prideskills:advancement",
+   "data": {
+    "experience": [
+     {
+      "condition": "is_challenge",
+      "expression": "60"
+     },
+     {
+      "condition": "is_goal",
+      "expression": "30"
+     },
+     {
+      "condition": "!is_challenge & !is_goal",
+      "expression": "15"
+     }
+    ],
+    "description": "Earn advancements: 15 xp (goals 30, challenges 60)."
+   }
+  },
+  {
+   "type": "prideskills:change_dimension",
+   "data": {
+    "experience": "20",
+    "description": "Travel to another dimension: 20 xp.",
+    "anti_farming": {
+     "limit_per_chunk": 3,
+     "reset_after_seconds": 600
+    }
+   }
+  },
+  {
+   "type": "prideskills:sleep",
+   "data": {
+    "experience": "5",
+    "description": "Sleep through the night: 5 xp."
+   }
+  }
+ ]
+}

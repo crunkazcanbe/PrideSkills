@@ -1,0 +1,113 @@
+{
+ "root": {
+  "definition": "root",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "artisan0": {
+  "definition": "artisan_0",
+  "x": 0,
+  "y": -56
+ },
+ "artisan1": {
+  "definition": "artisan_1",
+  "x": 6,
+  "y": -100
+ },
+ "artisan2": {
+  "definition": "artisan_2",
+  "x": 17,
+  "y": -143
+ },
+ "artisan3": {
+  "definition": "artisan_3",
+  "x": 34,
+  "y": -185
+ },
+ "smelter0": {
+  "definition": "smelter_0",
+  "x": 53,
+  "y": -17
+ },
+ "smelter1": {
+  "definition": "smelter_1",
+  "x": 97,
+  "y": -25
+ },
+ "smelter2": {
+  "definition": "smelter_2",
+  "x": 141,
+  "y": -28
+ },
+ "smelter3": {
+  "definition": "smelter_3",
+  "x": 186,
+  "y": -25
+ },
+ "smith0": {
+  "definition": "smith_0",
+  "x": 33,
+  "y": 45
+ },
+ "smith1": {
+  "definition": "smith_1",
+  "x": 54,
+  "y": 84
+ },
+ "smith2": {
+  "definition": "smith_2",
+  "x": 70,
+  "y": 126
+ },
+ "smith3": {
+  "definition": "smith_3",
+  "x": 81,
+  "y": 169
+ },
+ "smith4": {
+  "definition": "smith_4",
+  "x": 88,
+  "y": 215
+ },
+ "builder0": {
+  "definition": "builder_0",
+  "x": -33,
+  "y": 45
+ },
+ "builder1": {
+  "definition": "builder_1",
+  "x": -64,
+  "y": 77
+ },
+ "builder2": {
+  "definition": "builder_2",
+  "x": -98,
+  "y": 106
+ },
+ "builder3": {
+  "definition": "builder_3",
+  "x": -136,
+  "y": 130
+ },
+ "tinker0": {
+  "definition": "tinker_0",
+  "x": -53,
+  "y": -17
+ },
+ "tinker1": {
+  "definition": "tinker_1",
+  "x": -93,
+  "y": -37
+ },
+ "tinker2": {
+  "definition": "tinker_2",
+  "x": -131,
+  "y": -61
+ },
+ "tinker3": {
+  "definition": "tinker_3",
+  "x": -166,
+  "y": -89
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "root": {
+  "definition": "root",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "stride0": {
+  "definition": "stride_0",
+  "x": 0,
+  "y": -56
+ },
+ "stride1": {
+  "definition": "stride_1",
+  "x": 6,
+  "y": -100
+ },
+ "stride2": {
+  "definition": "stride_2",
+  "x": 17,
+  "y": -143
+ },
+ "stride3": {
+  "definition": "stride_3",
+  "x": 34,
+  "y": -185
+ },
+ "leap0": {
+  "definition": "leap_0",
+  "x": 53,
+  "y": -17
+ },
+ "leap1": {
+  "definition": "leap_1",
+  "x": 97,
+  "y": -25
+ },
+ "leap2": {
+  "definition": "leap_2",
+  "x": 141,
+  "y": -28
+ },
+ "leap3": {
+  "definition": "leap_3",
+  "x": 186,
+  "y": -25
+ },
+ "swim0": {
+  "definition": "swim_0",
+  "x": 33,
+  "y": 45
+ },
+ "swim1": {
+  "definition": "swim_1",
+  "x": 54,
+  "y": 84
+ },
+ "swim2": {
+  "definition": "swim_2",
+  "x": 70,
+  "y": 126
+ },
+ "swim3": {
+  "definition": "swim_3",
+  "x": 81,
+  "y": 169
+ },
+ "survivor0": {
+  "definition": "survivor_0",
+  "x": -33,
+  "y": 45
+ },
+ "survivor1": {
+  "definition": "survivor_1",
+  "x": -64,
+  "y": 77
+ },
+ "survivor2": {
+  "definition": "survivor_2",
+  "x": -98,
+  "y": 106
+ },
+ "survivor3": {
+  "definition": "survivor_3",
+  "x": -136,
+  "y": 130
+ },
+ "wayfarer0": {
+  "definition": "wayfarer_0",
+  "x": -53,
+  "y": -17
+ },
+ "wayfarer1": {
+  "definition": "wayfarer_1",
+  "x": -93,
+  "y": -37
+ },
+ "wayfarer2": {
+  "definition": "wayfarer_2",
+  "x": -131,
+  "y": -61
+ },
+ "wayfarer3": {
+  "definition": "wayfarer_3",
+  "x": -166,
+  "y": -89
+ }
+}

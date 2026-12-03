@@ -1,0 +1,128 @@
+{
+ "root": {
+  "definition": "root",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "arcane0": {
+  "definition": "arcane_0",
+  "x": 0,
+  "y": -56
+ },
+ "arcane1": {
+  "definition": "arcane_1",
+  "x": 6,
+  "y": -100
+ },
+ "arcane2": {
+  "definition": "arcane_2",
+  "x": 17,
+  "y": -143
+ },
+ "arcane3": {
+  "definition": "arcane_3",
+  "x": 34,
+  "y": -185
+ },
+ "ward0": {
+  "definition": "ward_0",
+  "x": 48,
+  "y": -28
+ },
+ "ward1": {
+  "definition": "ward_1",
+  "x": 89,
+  "y": -45
+ },
+ "ward2": {
+  "definition": "ward_2",
+  "x": 132,
+  "y": -57
+ },
+ "ward3": {
+  "definition": "ward_3",
+  "x": 177,
+  "y": -63
+ },
+ "alchemy0": {
+  "definition": "alchemy_0",
+  "x": 48,
+  "y": 28
+ },
+ "alchemy1": {
+  "definition": "alchemy_1",
+  "x": 83,
+  "y": 55
+ },
+ "alchemy2": {
+  "definition": "alchemy_2",
+  "x": 115,
+  "y": 86
+ },
+ "alchemy3": {
+  "definition": "alchemy_3",
+  "x": 143,
+  "y": 122
+ },
+ "wisdom0": {
+  "definition": "wisdom_0",
+  "x": 0,
+  "y": 56
+ },
+ "wisdom1": {
+  "definition": "wisdom_1",
+  "x": -6,
+  "y": 100
+ },
+ "wisdom2": {
+  "definition": "wisdom_2",
+  "x": -17,
+  "y": 143
+ },
+ "wisdom3": {
+  "definition": "wisdom_3",
+  "x": -34,
+  "y": 185
+ },
+ "enchant0": {
+  "definition": "enchant_0",
+  "x": -48,
+  "y": 28
+ },
+ "enchant1": {
+  "definition": "enchant_1",
+  "x": -89,
+  "y": 45
+ },
+ "enchant2": {
+  "definition": "enchant_2",
+  "x": -132,
+  "y": 57
+ },
+ "enchant3": {
+  "definition": "enchant_3",
+  "x": -177,
+  "y": 63
+ },
+ "mystic0": {
+  "definition": "mystic_0",
+  "x": -48,
+  "y": -28
+ },
+ "mystic1": {
+  "definition": "mystic_1",
+  "x": -83,
+  "y": -55
+ },
+ "mystic2": {
+  "definition": "mystic_2",
+  "x": -115,
+  "y": -86
+ },
+ "mystic3": {
+  "definition": "mystic_3",
+  "x": -143,
+  "y": -122
+ }
+}

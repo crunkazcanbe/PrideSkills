@@ -1,0 +1,15 @@
+{
+ "title": "Magic",
+ "description": "Enchanting, brewing and the arcane.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:enchanted_book"
+  }
+ },
+ "background": "textures/gui/advancements/backgrounds/end.png",
+ "unlocked_by_default": true,
+ "exclusive_root": false,
+ "color": "732982",
+ "level_limit": 48
+}

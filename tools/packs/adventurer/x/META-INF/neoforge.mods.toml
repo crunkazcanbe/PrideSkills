@@ -1,0 +1,8 @@
+license="MIT"
+
+[[mods]]
+modId="adventurer_skills"
+version="1.3"
+displayName="Adventurer Skills"
+description="Adds a balanced, fully custom skill tree designed to enhance progression within Pufferfish’s Skills."
+authors="SundGGs"
